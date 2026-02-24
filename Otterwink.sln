@@ -1,0 +1,70 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Otterwink.Infrastructure", "Otterwink.Infrastructure\Otterwink.Infrastructure.csproj", "{65442708-60F5-4A1F-9D6C-A68ECB6748A5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Database", "Database", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Tests", "Tests", "{1432CE5F-A3FD-4C96-B128-D7FCF5BA988E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{8101F773-1DDA-41AC-9F0F-8BB12A6F2AD5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Otterwink.Domain", "Otterwink.Domain\Otterwink.Domain.csproj", "{4A11D1C5-76EE-47A9-BE6F-80073FB9E0F2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Web", "Web", "{68B72C9A-7853-4079-9645-636279402D42}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Otterwink.WebApp", "Otterwink.WebApp\Otterwink.WebApp.csproj", "{62EADE38-5960-4B74-B661-FEE5AD93BFB5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Otterwink.Shared", "Otterwink.Shared\Otterwink.Shared.csproj", "{64CDA4BA-4123-4D2F-AB37-36005891A6AE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Otterwink.Shared.Tests", "Otterwink.Shared.Tests\Otterwink.Shared.Tests.csproj", "{D7E4E3FC-0CF4-4FD6-B1E8-7A6FA2794E70}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Otterwink.Application", "Otterwink.Application\Otterwink.Application.csproj", "{D620DE5E-8A35-4647-B380-40DC36E5ABB5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65442708-60F5-4A1F-9D6C-A68ECB6748A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65442708-60F5-4A1F-9D6C-A68ECB6748A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65442708-60F5-4A1F-9D6C-A68ECB6748A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65442708-60F5-4A1F-9D6C-A68ECB6748A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A11D1C5-76EE-47A9-BE6F-80073FB9E0F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A11D1C5-76EE-47A9-BE6F-80073FB9E0F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A11D1C5-76EE-47A9-BE6F-80073FB9E0F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A11D1C5-76EE-47A9-BE6F-80073FB9E0F2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{62EADE38-5960-4B74-B661-FEE5AD93BFB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{62EADE38-5960-4B74-B661-FEE5AD93BFB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{62EADE38-5960-4B74-B661-FEE5AD93BFB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{62EADE38-5960-4B74-B661-FEE5AD93BFB5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64CDA4BA-4123-4D2F-AB37-36005891A6AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64CDA4BA-4123-4D2F-AB37-36005891A6AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64CDA4BA-4123-4D2F-AB37-36005891A6AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64CDA4BA-4123-4D2F-AB37-36005891A6AE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D7E4E3FC-0CF4-4FD6-B1E8-7A6FA2794E70}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D7E4E3FC-0CF4-4FD6-B1E8-7A6FA2794E70}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D7E4E3FC-0CF4-4FD6-B1E8-7A6FA2794E70}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D7E4E3FC-0CF4-4FD6-B1E8-7A6FA2794E70}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D620DE5E-8A35-4647-B380-40DC36E5ABB5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D620DE5E-8A35-4647-B380-40DC36E5ABB5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D620DE5E-8A35-4647-B380-40DC36E5ABB5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D620DE5E-8A35-4647-B380-40DC36E5ABB5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{65442708-60F5-4A1F-9D6C-A68ECB6748A5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{4A11D1C5-76EE-47A9-BE6F-80073FB9E0F2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{62EADE38-5960-4B74-B661-FEE5AD93BFB5} = {68B72C9A-7853-4079-9645-636279402D42}
+		{D7E4E3FC-0CF4-4FD6-B1E8-7A6FA2794E70} = {1432CE5F-A3FD-4C96-B128-D7FCF5BA988E}
+		{D620DE5E-8A35-4647-B380-40DC36E5ABB5} = {8101F773-1DDA-41AC-9F0F-8BB12A6F2AD5}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2A73FAC4-7E62-4D54-A42B-BDFB583BABA3}
+	EndGlobalSection
+EndGlobal
