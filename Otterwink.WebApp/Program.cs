@@ -6,6 +6,8 @@ internal class Program
 {
     private static void Main(string[] args)
     {
+        Console.WriteLine("teste");
+
         var builder = WebApplication.CreateBuilder(args);
 
         builder.Services.AddApplication();
